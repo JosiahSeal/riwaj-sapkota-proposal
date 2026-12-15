@@ -25,23 +25,19 @@
   html,body{margin:0; padding:0}
   body{
     color:var(--silver); font:16px/1.6 var(--sans);
-    background-color:var(--ground);
-    background-image:
-      linear-gradient(var(--grid) 2px, transparent 2px),
-      linear-gradient(90deg, var(--grid) 2px, transparent 2px);
-    background-size:39px 39px, 39px 39px;
+    background-color:#0A0F12;
   }
   body::before{
     content:""; position:fixed; inset:0; pointer-events:none; z-index:-1;
-    background:radial-gradient(118% 62% at 50% 0%, rgba(72,92,112,.34), transparent 70%);
+    background:#0A0F12 url("bg.jpg") center / cover no-repeat;
   }
   main{max-width:38rem; margin:0 auto; padding:clamp(28px,7vw,54px) 20px 40px}
   section{margin-top:44px}
 
-  .lockup{display:flex; align-items:center; gap:14px; margin-bottom:34px}
-  .mark{height:64px; width:auto; display:block}
-  .w1{font:700 27px/1 var(--disp); letter-spacing:-.012em; color:#DCE0E3}
-  .w2{font:600 12.6px/1 var(--disp); letter-spacing:.088em; color:#B6BEC4; margin-top:7px}
+  .lockup{display:flex; align-items:center; gap:18px; margin-bottom:38px}
+  .mark{height:clamp(84px,24vw,104px); width:auto; display:block}
+  .w1{font:700 clamp(36px,10vw,44px)/1 var(--disp); letter-spacing:-.012em; color:#DCE0E3}
+  .w2{font:600 clamp(16px,4.4vw,19px)/1 var(--disp); letter-spacing:.088em; color:#C4CBD0; margin-top:9px}
 
   .eyebrow{font:600 11px/1 var(--sans); letter-spacing:.2em; text-transform:uppercase; color:var(--teal); margin-bottom:12px}
   h1{font:700 clamp(28px,7.4vw,36px)/1.1 var(--disp); letter-spacing:-.022em; margin:0 0 10px; color:#fff; text-wrap:balance}
